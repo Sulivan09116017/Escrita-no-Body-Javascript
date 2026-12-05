@@ -1,0 +1,23 @@
+
+p{
+    color: black;
+    font-size: 36px;
+    text-align: left;
+    margin: none;
+    display: inline;
+    white-space: pre;
+}
+b{
+    color: black;
+    font-size: 36px;
+    text-align: left;
+    animation: traco 0.4s linear 0s infinite alternate forwards;
+}
+@keyframes traco {
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}
